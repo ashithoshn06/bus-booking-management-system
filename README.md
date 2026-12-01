@@ -121,81 +121,81 @@ The following images are stored in the repository's `photos/` directory.
 
 The landing dashboard introduces the booking interface and provides access to the main passenger and administrator actions.
 
-<p align="center">
-  ![Karnataka Sleeper main dashboard](./photos/dashboard.jpg)
-</p>
+
+![Karnataka Sleeper main dashboard](./photos/dashboard.jpg)
+
 
 ### 2. Bus Search
 
 Passengers choose their source city, destination city, and journey date to view the available coach options for that route.
 
-<p align="center">
-  ![Bus search interface](./photos/bus%20search.jpg)
-</p>
+
+![Bus search interface](./photos/bus%20search.jpg)
+
 
 ### 3. Passenger Login
 
 Passengers can create an account or sign in to access their profile and booking history.
 
-<p align="center">
-  ![Passenger login interface](./photos/login.jpg)
-</p>
+
+![Passenger login interface](./photos/login.jpg)
+
 
 ### 4. Berth Selection
 
 The berth-selection screen separates the lower and upper decks. Available, selected, and occupied berths are shown with different visual states.
 
-<p align="center">
-  ![Lower and upper berth selection](./photos/berth%20selection.jpg)
-</p>
+
+![Lower and upper berth selection](./photos/berth%20selection.jpg)
+
 
 ### 5. Passenger Details
 
 For group bookings, each selected berth has its own passenger name and age fields.
 
-<p align="center">
-  ![Passenger details form for selected berths](./photos/passenger%20details.jpg)
-</p>
+
+![Passenger details form for selected berths](./photos/passenger%20details.jpg)
+
 
 ### 6. Payment Step — Interface Preview
 
 The application contains a QR-based payment screen and a confirmation action. **This is a simulated payment flow, not a live or verified UPI transaction.** The image below is retained as a visual reference for a possible future payment integration.
 
-<p align="center">
-  ![Payment interface reference for future integration](./photos/sample%20payment%20gateway%20for%20future%20integration.jpg)
-</p>
+
+![Payment interface reference for future integration](./photos/sample%20payment%20gateway%20for%20future%20integration.jpg)
+
 
 ### 7. Ticket Generation
 
 After the booking confirmation action, the application creates ticket records and displays the generated ticket details.
 
-<p align="center">
-  ![Generated passenger tickets](./photos/ticket%20generation.jpg)
-</p>
+
+![Generated passenger tickets](./photos/ticket%20generation.jpg)
+
 
 ### 8. My Bookings
 
 Logged-in passengers can review their own booking history and look up tickets using a PNR or Booking ID.
 
-<p align="center">
-  ![Passenger My Bookings dashboard](./photos/my%20booking%20dashboard.jpg)
-</p>
+
+![Passenger My Bookings dashboard](./photos/my%20booking%20dashboard.jpg)
+
 
 ### 9. Administrator Login
 
 The administrator interface is protected by a separate login flow.
 
-<p align="center">
-  ![Administrator login screen](./photos/admin%20login.jpg)
-</p>
+
+![Administrator login screen](./photos/admin%20login.jpg)
+
 
 ### 10. Administrator Dashboard
 
 Administrators can review booking metrics, search records, filter by route/date/passenger, edit tickets, and manage cancellations.
 
-<p align="center">
-  ![Administrator dashboard with booking management controls](./photos/admin%20dashboard%20has%20all%20controls.jpg)
-</p>
+
+![Administrator dashboard with booking management controls](./photos/admin%20dashboard%20has%20all%20controls.jpg)
+
 
 ## ✨ Core Features
 
