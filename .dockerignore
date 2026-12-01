@@ -1,0 +1,11 @@
+.git
+.gitignore
+target/
+.settings/
+.project
+.classpath
+*.iml
+.idea/
+*.log
+.DS_Store
+Thumbs.db
