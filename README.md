@@ -122,7 +122,7 @@ The following images are stored in the repository's `photos/` directory.
 The landing dashboard introduces the booking interface and provides access to the main passenger and administrator actions.
 
 <p align="center">
-  <img src="photos/dashboard.jpg" alt="Karnataka Sleeper main dashboard" width="900">
+  <img src="https://raw.githubusercontent.com/ashithoshn06/bus-booking-management-system/main/photos/dashboard.jpg" alt="Karnataka Sleeper main dashboard" width="900">
 </p>
 
 ### 2. Bus Search
@@ -130,7 +130,7 @@ The landing dashboard introduces the booking interface and provides access to th
 Passengers choose their source city, destination city, and journey date to view the available coach options for that route.
 
 <p align="center">
-  <img src="photos/bus%20search.jpg" alt="Bus search interface" width="900">
+  <img src="https://raw.githubusercontent.com/ashithoshn06/bus-booking-management-system/main/photos/bus%20search.jpg" alt="Bus search interface" width="900">
 </p>
 
 ### 3. Passenger Login
@@ -138,7 +138,7 @@ Passengers choose their source city, destination city, and journey date to view 
 Passengers can create an account or sign in to access their profile and booking history.
 
 <p align="center">
-  <img src="photos/login.jpg" alt="Passenger login interface" width="900">
+  <img src="https://raw.githubusercontent.com/ashithoshn06/bus-booking-management-system/main/photos/login.jpg" alt="Passenger login interface" width="900">
 </p>
 
 ### 4. Berth Selection
@@ -146,7 +146,7 @@ Passengers can create an account or sign in to access their profile and booking 
 The berth-selection screen separates the lower and upper decks. Available, selected, and occupied berths are shown with different visual states.
 
 <p align="center">
-  <img src="photos/berth%20selection.jpg" alt="Lower and upper berth selection" width="900">
+  <img src="https://raw.githubusercontent.com/ashithoshn06/bus-booking-management-system/main/photos/berth%20selection.jpg" alt="Lower and upper berth selection" width="900">
 </p>
 
 ### 5. Passenger Details
@@ -154,7 +154,7 @@ The berth-selection screen separates the lower and upper decks. Available, selec
 For group bookings, each selected berth has its own passenger name and age fields.
 
 <p align="center">
-  <img src="photos/passenger%20details.jpg" alt="Passenger details form for selected berths" width="900">
+  <img src="https://raw.githubusercontent.com/ashithoshn06/bus-booking-management-system/main/photos/passenger%20details.jpg" alt="Passenger details form for selected berths" width="900">
 </p>
 
 ### 6. Payment Step — Interface Preview
@@ -162,7 +162,7 @@ For group bookings, each selected berth has its own passenger name and age field
 The application contains a QR-based payment screen and a confirmation action. **This is a simulated payment flow, not a live or verified UPI transaction.** The image below is retained as a visual reference for a possible future payment integration.
 
 <p align="center">
-  <img src="photos/sample%20payment%20gateway%20for%20future%20integration.jpg" alt="Payment interface reference for future integration" width="900">
+  <img src="https://raw.githubusercontent.com/ashithoshn06/bus-booking-management-system/main/photos/sample%20payment%20gateway%20for%20future%20integration.jpg" alt="Payment interface reference for future integration" width="900">
 </p>
 
 ### 7. Ticket Generation
@@ -170,7 +170,7 @@ The application contains a QR-based payment screen and a confirmation action. **
 After the booking confirmation action, the application creates ticket records and displays the generated ticket details.
 
 <p align="center">
-  <img src="photos/ticket%20generation.jpg" alt="Generated passenger tickets" width="900">
+  <img src="https://raw.githubusercontent.com/ashithoshn06/bus-booking-management-system/main/photos/ticket%20generation.jpg" alt="Generated passenger tickets" width="900">
 </p>
 
 ### 8. My Bookings
@@ -178,7 +178,7 @@ After the booking confirmation action, the application creates ticket records an
 Logged-in passengers can review their own booking history and look up tickets using a PNR or Booking ID.
 
 <p align="center">
-  <img src="photos/my%20booking%20dashboard.jpg" alt="Passenger My Bookings dashboard" width="900">
+  <img src="https://raw.githubusercontent.com/ashithoshn06/bus-booking-management-system/main/photos/my%20booking%20dashboard.jpg" alt="Passenger My Bookings dashboard" width="900">
 </p>
 
 ### 9. Administrator Login
@@ -186,7 +186,7 @@ Logged-in passengers can review their own booking history and look up tickets us
 The administrator interface is protected by a separate login flow.
 
 <p align="center">
-  <img src="photos/admin%20login.jpg" alt="Administrator login screen" width="900">
+  <img src="https://raw.githubusercontent.com/ashithoshn06/bus-booking-management-system/main/photos/admin%20login.jpg" alt="Administrator login screen" width="900">
 </p>
 
 ### 10. Administrator Dashboard
@@ -194,7 +194,7 @@ The administrator interface is protected by a separate login flow.
 Administrators can review booking metrics, search records, filter by route/date/passenger, edit tickets, and manage cancellations.
 
 <p align="center">
-  <img src="photos/admin%20dashboard%20has%20all%20controls.jpg" alt="Administrator dashboard with booking management controls" width="900">
+  <img src="https://raw.githubusercontent.com/ashithoshn06/bus-booking-management-system/main/photos/admin%20dashboard%20has%20all%20controls.jpg" alt="Administrator dashboard with booking management controls" width="900">
 </p>
 
 ## ✨ Core Features
